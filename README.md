@@ -8,7 +8,7 @@ SmartHire is a production-grade Intelligent Hiring Assistant that bridges **dete
 
 Click the link below to watch a 3-minute walkthrough of the SmartHire platform in action, demonstrating document ingestion, the hybrid match engine, interactive candidate chat, and the real-time system auditor:
 
-👉 **[Watch the SmartHire Demo Video on YouTube](YOUR_VIDEO_LINK_HERE)**
+👉 **[Watch the SmartHire Demo Video on YouTube](https://youtu.be/ECIMmK0tzRU?si=ZCDECWqSol8AdwPp)**
 
 ---
 
