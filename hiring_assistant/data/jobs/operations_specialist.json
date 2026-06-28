@@ -1,0 +1,19 @@
+{
+  "title": "Operations Specialist",
+  "department": "Operations",
+  "required_skills": [
+    "Operations",
+    "Process Improvement",
+    "Excel",
+    "Data Entry",
+    "Inventory Management"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "ERP Systems",
+    "Logistics"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Maintain supply chains inventory, coordinate workflow scheduling, and enter operational logs."
+}

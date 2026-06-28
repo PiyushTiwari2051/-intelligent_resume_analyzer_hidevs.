@@ -1,0 +1,19 @@
+{
+  "title": "Growth Marketer",
+  "department": "Marketing",
+  "required_skills": [
+    "Growth Hacking",
+    "A/B Testing",
+    "Google Ads",
+    "SQL",
+    "Google Analytics"
+  ],
+  "preferred_skills": [
+    "Python",
+    "HTML/CSS",
+    "SEO"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage marketing experiments, optimize conversion funnels, and manage paid ads campaigns."
+}

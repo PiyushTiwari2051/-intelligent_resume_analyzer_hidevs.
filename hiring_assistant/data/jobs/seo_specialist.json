@@ -1,0 +1,19 @@
+{
+  "title": "SEO Specialist",
+  "department": "Marketing",
+  "required_skills": [
+    "SEO",
+    "Keyword Research",
+    "Google Analytics",
+    "Search Console",
+    "Content Strategy"
+  ],
+  "preferred_skills": [
+    "Link Building",
+    "Semrush",
+    "HTML"
+  ],
+  "min_experience": 2,
+  "min_education": "Bachelor's Degree",
+  "description": "Optimize metadata structures, perform keyword auditing, and develop link building profiles."
+}

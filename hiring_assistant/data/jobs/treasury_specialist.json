@@ -1,0 +1,19 @@
+{
+  "title": "Treasury Specialist",
+  "department": "Finance",
+  "required_skills": [
+    "Treasury Management",
+    "Cash Management",
+    "Excel",
+    "Banking",
+    "Reporting"
+  ],
+  "preferred_skills": [
+    "CTP",
+    "Liquidity Analysis",
+    "Risk Management"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Direct daily banking transactions, perform liquidity assessments, and manage foreign exchange risks."
+}

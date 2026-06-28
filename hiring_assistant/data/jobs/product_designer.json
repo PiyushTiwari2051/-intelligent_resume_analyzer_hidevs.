@@ -1,0 +1,19 @@
+{
+  "title": "Product Designer",
+  "department": "Design",
+  "required_skills": [
+    "Figma",
+    "UX Design",
+    "Product Strategy",
+    "User Research",
+    "Interaction Design"
+  ],
+  "preferred_skills": [
+    "HTML/CSS",
+    "Prototyping Tools",
+    "A/B Testing"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Own feature designs end-to-end, managing user journeys, wireframes, and design components library."
+}

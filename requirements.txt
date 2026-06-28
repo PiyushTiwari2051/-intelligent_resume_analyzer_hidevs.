@@ -1,0 +1,21 @@
+# Core Application Frameworks
+streamlit>=1.35.0
+flask>=3.0.0
+python-dotenv>=1.0.1
+
+# Generative AI & Orchestration
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-groq>=0.1.0
+groq>=0.37.0
+
+# Vector Database & Text Embeddings
+chromadb>=0.5.0
+sentence-transformers>=2.3.0
+
+# Document Loaders & Parsers
+pypdf>=6.0.0
+docx2txt>=0.8
+
+# Database Memory & Storage
+pymongo>=4.10.0

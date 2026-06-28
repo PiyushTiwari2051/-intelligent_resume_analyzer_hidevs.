@@ -1,0 +1,19 @@
+{
+  "title": "Customer Onboarding Specialist",
+  "department": "Customer Success",
+  "required_skills": [
+    "Onboarding",
+    "Training",
+    "Customer Support",
+    "Project Management",
+    "SaaS"
+  ],
+  "preferred_skills": [
+    "Figma",
+    "Jira",
+    "Technical Writing"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Guide customers through installation configuration configurations, run user classes, and resolve initial blockers."
+}

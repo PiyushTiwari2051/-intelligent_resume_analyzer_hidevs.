@@ -1,0 +1,19 @@
+{
+  "title": "Product Manager",
+  "department": "Product",
+  "required_skills": [
+    "Product Management",
+    "Agile",
+    "User Research",
+    "Roadmapping",
+    "Jira"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "Figma",
+    "A/B Testing"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Scope target client profiles, manage feature pipelines, and write functional development briefs."
+}

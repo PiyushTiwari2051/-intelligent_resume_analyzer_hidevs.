@@ -1,0 +1,19 @@
+{
+  "title": "Marketing Manager",
+  "department": "Marketing",
+  "required_skills": [
+    "Marketing Strategy",
+    "Campaign Management",
+    "SEO",
+    "Analytics",
+    "Budgeting"
+  ],
+  "preferred_skills": [
+    "Google Analytics",
+    "Copywriting",
+    "HubSpot"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Design omni-channel campaigns, allocate marketing budgets, audit lead analytics, and direct campaigns."
+}

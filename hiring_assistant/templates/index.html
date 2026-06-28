@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartHire AI — Intelligent Hiring Assistant</title>
+  <!-- Google Fonts: Outfit (modern sans) and Fira Code (monospace) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="dark-theme">
+
+  <!-- APP CONTAINER -->
+  <div class="app-container">
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-icon">🧠</span>
+        <div class="logo-text">
+          <h2>SmartHire</h2>
+          <span>AI Decision Engine</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-menu">
+        <button class="menu-item active" onclick="switchTab('dashboard-tab')">
+          <span class="menu-icon">📊</span> Dashboard Overview
+        </button>
+        <button class="menu-item" onclick="switchTab('parser-tab')">
+          <span class="menu-icon">📄</span> Resume Parser
+        </button>
+        <button class="menu-item" onclick="switchTab('jobs-tab')">
+          <span class="menu-icon">💼</span> Job Manager
+        </button>
+        <button class="menu-item" onclick="switchTab('match-tab')">
+          <span class="menu-icon">⚖️</span> Match Engine & A/B
+        </button>
+        <button class="menu-item" onclick="switchTab('ai-tab')">
+          <span class="menu-icon">⚡</span> AI Prompt Playground
+        </button>
+        <button class="menu-item" onclick="switchTab('exports-tab')">
+          <span class="menu-icon">💾</span> Saved Reports
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="connection-status">
+          <span class="status-dot online"></span>
+          <span>Engine Status: Online</span>
+        </div>
+        <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()">
+          🌓 Toggle Light Mode
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN MAIN CONTENT -->
+    <main class="main-content">
+      
+      <!-- TOP NAVIGATION BAR -->
+      <header class="top-bar">
+        <div class="page-title-area">
+          <h1 id="page-title">Dashboard Overview</h1>
+          <p id="page-subtitle" class="text-secondary">Explore candidate leaderboards and pool metrics.</p>
+        </div>
+        <div class="top-bar-actions">
+          <button class="btn btn-primary" onclick="openUploadModal()">
+            <span>➕</span> Upload New Resume
+          </button>
+        </div>
+      </header>
+
+      <!-- TAB CONTENTS -->
+      <div class="tab-viewport">
+
+        <!-- 1. DASHBOARD OVERVIEW TAB -->
+        <section id="dashboard-tab" class="tab-pane active">
+          <!-- QUICK STATS -->
+          <div class="stats-grid">
+            <div class="stat-card glass-panel">
+              <div class="stat-icon">📄</div>
+              <div class="stat-info">
+                <h3>Total Resumes</h3>
+                <span id="stat-resumes-count">0</span>
+              </div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-icon">💼</div>
+              <div class="stat-info">
+                <h3>Active Jobs</h3>
+                <span id="stat-jobs-count">0</span>
+              </div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-icon">📈</div>
+              <div class="stat-info">
+                <h3>Reports Exported</h3>
+                <span id="stat-reports-count">0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BATCH MATCHING LEADERBOARD SECTION -->
+          <div class="card glass-panel main-leaderboard-card">
+            <div class="card-header">
+              <div>
+                <h2>Talent Pool Rankings</h2>
+                <p class="text-secondary">Select a job position to score and rank all available resumes.</p>
+              </div>
+              <div class="leaderboard-actions">
+                <select id="leaderboard-job-select" class="form-select" onchange="runBatchMatching()">
+                  <!-- Dynamically populated -->
+                </select>
+                <button class="btn btn-secondary" onclick="runBatchMatching()">🔄 Refresh Rankings</button>
+              </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="leaderboard-loading" class="spinner-container hidden">
+              <div class="loading-spinner"></div>
+              <p>Analyzing resume database...</p>
+            </div>
+
+            <!-- Leaderboard Table -->
+            <div id="leaderboard-container">
+              <div class="empty-state">
+                <div class="empty-state-icon">⚖️</div>
+                <h3>No Rankings Run Yet</h3>
+                <p>Select a job description above to rank the candidate database against requirements.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. RESUME PARSER TAB -->
+        <section id="parser-tab" class="tab-pane">
+          <div class="grid-2-1">
+            <!-- Left Side: Paste & Upload -->
+            <div class="card glass-panel">
+              <h2>Upload / Paste Resume</h2>
+              <p class="text-secondary mb-4">Input raw resume text or upload a plain-text file to run the parsing parser.</p>
+
+              <!-- Drag & Drop area -->
+              <div class="drop-zone" id="resume-drop-zone">
+                <span class="drop-zone-icon">📤</span>
+                <span class="drop-zone-text">Drag and drop resume.txt here or click to browse</span>
+                <input type="file" id="resume-file-input" accept=".txt" class="hidden">
+              </div>
+
+              <div class="divider text-center my-4"><span>OR</span></div>
+
+              <!-- Text Area -->
+              <div class="form-group">
+                <label for="resume-paste-text">Paste Raw Resume Text</label>
+                <textarea id="resume-paste-text" class="form-control" rows="12" placeholder="Paste full resume plain text content here..."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="resume-paste-name">Candidate Name Reference (Optional)</label>
+                <input type="text" id="resume-paste-name" class="form-control" placeholder="e.g. John Doe">
+              </div>
+              <button class="btn btn-primary btn-block" onclick="parsePastedResume()">⚡ Run Resume Parser</button>
+            </div>
+
+            <!-- Right Side: Structured Outputs -->
+            <div class="card glass-panel flex-column">
+              <div class="card-header">
+                <h2>Extracted Profile</h2>
+                <span id="parser-badge" class="badge badge-secondary">Idle</span>
+              </div>
+              
+              <!-- Loading spinner -->
+              <div id="parser-loading" class="spinner-container hidden">
+                <div class="loading-spinner"></div>
+                <p>Running parser pipelines...</p>
+              </div>
+
+              <!-- Profile Details -->
+              <div id="parser-results-container" class="profile-details-viewer scroll-y">
+                <div class="empty-state">
+                  <div class="empty-state-icon">🔍</div>
+                  <h3>No Extracted Profile</h3>
+                  <p>Parse a resume to see structured metadata (name, email, skills, work experience).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. JOB MANAGER TAB -->
+        <section id="jobs-tab" class="tab-pane">
+          <div class="grid-1-2">
+            <!-- Left Side: Create Job -->
+            <div class="card glass-panel">
+              <h2>Add Job Description</h2>
+              <p class="text-secondary mb-4">Define a new role and configure matching weights.</p>
+              
+              <form id="job-form" onsubmit="saveJob(event)">
+                <div class="form-group">
+                  <label for="job-title">Job Title*</label>
+                  <input type="text" id="job-title" class="form-control" placeholder="e.g. Senior Backend Dev" required>
+                </div>
+                <div class="grid-2 gap-3">
+                  <div class="form-group">
+                    <label for="job-dept">Department</label>
+                    <input type="text" id="job-dept" class="form-control" placeholder="e.g. Engineering">
+                  </div>
+                  <div class="form-group">
+                    <label for="job-loc">Location</label>
+                    <input type="text" id="job-loc" class="form-control" placeholder="e.g. Remote / Austin, TX">
+                  </div>
+                </div>
+                <div class="grid-3 gap-2">
+                  <div class="form-group">
+                    <label for="job-min-exp">Min Exp (Yrs)</label>
+                    <input type="number" id="job-min-exp" class="form-control" value="3" min="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="job-pref-exp">Pref Exp (Yrs)</label>
+                    <input type="number" id="job-pref-exp" class="form-control" value="5" min="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="job-edu">Education</label>
+                    <select id="job-edu" class="form-select">
+                      <option value="Any">Any Level</option>
+                      <option value="High School">High School</option>
+                      <option value="Associate's">Associate's</option>
+                      <option value="Bachelor's" selected>Bachelor's</option>
+                      <option value="Master's">Master's</option>
+                      <option value="PhD">PhD</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="job-req-skills">Required Skills (Comma separated)</label>
+                  <input type="text" id="job-req-skills" class="form-control" placeholder="python, sql, git">
+                </div>
+                <div class="form-group">
+                  <label for="job-pref-skills">Preferred Skills (Comma separated)</label>
+                  <input type="text" id="job-pref-skills" class="form-control" placeholder="docker, aws, kubernetes">
+                </div>
+
+                <div class="form-group">
+                  <label>Scoring Strategy Weights (%)</label>
+                  <div class="weights-sliders-container">
+                    <div class="slider-group">
+                      <div class="slider-label">
+                        <span>Skills weight</span>
+                        <span id="val-w-skills">50%</span>
+                      </div>
+                      <input type="range" id="weight-skills" min="0" max="100" value="50" oninput="adjustWeights('skills')">
+                    </div>
+                    <div class="slider-group">
+                      <div class="slider-label">
+                        <span>Experience weight</span>
+                        <span id="val-w-exp">30%</span>
+                      </div>
+                      <input type="range" id="weight-exp" min="0" max="100" value="30" oninput="adjustWeights('exp')">
+                    </div>
+                    <div class="slider-group">
+                      <div class="slider-label">
+                        <span>Education weight</span>
+                        <span id="val-w-edu">20%</span>
+                      </div>
+                      <input type="range" id="weight-edu" min="0" max="100" value="20" oninput="adjustWeights('edu')">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="job-desc">Job Description Text</label>
+                  <textarea id="job-desc" class="form-control" rows="4" placeholder="Brief summary of duties..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">💾 Save Job Position</button>
+              </form>
+            </div>
+
+            <!-- Right Side: Job Lists -->
+            <div class="card glass-panel">
+              <h2>Job Library</h2>
+              <p class="text-secondary mb-4">View existing positions loaded in the hiring assistant data directories.</p>
+              
+              <div id="jobs-list-container" class="jobs-list-viewer scroll-y">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. MATCH ENGINE & A/B TESTING -->
+        <section id="match-tab" class="tab-pane">
+          <!-- Selection bar -->
+          <div class="card glass-panel match-selection-bar">
+            <div class="grid-3 gap-3 align-items-end">
+              <div class="form-group mb-0">
+                <label for="match-resume-select">Select Candidate Profile</label>
+                <select id="match-resume-select" class="form-select"></select>
+              </div>
+              <div class="form-group mb-0">
+                <label for="match-job-select">Select Job Position</label>
+                <select id="match-job-select" class="form-select"></select>
+              </div>
+              <button class="btn btn-primary" onclick="runMatching()">⚡ Compare & Evaluate Match</button>
+            </div>
+          </div>
+
+          <!-- Matching Engine Loading -->
+          <div id="matching-loading" class="spinner-container hidden glass-panel p-5">
+            <div class="loading-spinner"></div>
+            <p>Running scoring models and A/B evaluations...</p>
+          </div>
+
+          <!-- Matching Results View -->
+          <div id="matching-results-area" class="hidden">
+            <div class="grid-2 mb-4">
+              <!-- Score panel -->
+              <div class="card glass-panel text-center">
+                <h2>Match Evaluation Score</h2>
+                <div class="score-circle-container">
+                  <div class="visual-score-circle" id="match-visual-circle">
+                    <div class="visual-score-inner">
+                      <span id="match-score-num">0</span>
+                      <span class="score-den">/100</span>
+                    </div>
+                  </div>
+                </div>
+                <div id="match-rec-banner" class="rec-banner-ui">
+                  RECOMMEND
+                </div>
+                <p id="match-rec-detail" class="text-secondary mt-2">Good fit — schedule for technical interview</p>
+
+                <!-- Detailed Breakdown Bars -->
+                <div class="detailed-bars-area mt-4">
+                  <div class="progress-bar-item">
+                    <div class="bar-lbl">
+                      <span>Skill Match score</span>
+                      <span id="val-match-skills">0/50</span>
+                    </div>
+                    <div class="bar-tr"><div class="bar-fl bg-blue" id="fill-match-skills"></div></div>
+                  </div>
+                  <div class="progress-bar-item">
+                    <div class="bar-lbl">
+                      <span>Experience score</span>
+                      <span id="val-match-exp">0/30</span>
+                    </div>
+                    <div class="bar-tr"><div class="bar-fl bg-indigo" id="fill-match-exp"></div></div>
+                  </div>
+                  <div class="progress-bar-item">
+                    <div class="bar-lbl">
+                      <span>Education score</span>
+                      <span id="val-match-edu">0/20</span>
+                    </div>
+                    <div class="bar-tr"><div class="bar-fl bg-purple" id="fill-match-edu"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A/B Comparison Strategy view -->
+              <div class="card glass-panel">
+                <h2>A/B Algorithm Comparison</h2>
+                <p class="text-secondary mb-4">Compare standard additive strategy against custom weighted strategy.</p>
+                
+                <div class="ab-scores-card">
+                  <div class="ab-score-box">
+                    <span class="ab-strategy-name">Basic Strategy</span>
+                    <span class="ab-score-val" id="ab-score-basic">0/100</span>
+                    <span class="text-secondary text-xs">Equal points</span>
+                  </div>
+                  <div class="ab-score-divider">VS</div>
+                  <div class="ab-score-box">
+                    <span class="ab-strategy-name">Weighted Strategy</span>
+                    <span class="ab-score-val text-primary" id="ab-score-weighted">0/100</span>
+                    <span class="text-secondary text-xs">Weighted skills</span>
+                  </div>
+                </div>
+
+                <div id="ab-agreement-badge" class="ab-agreement-badge-ui mt-3">
+                  Algorithms Agree
+                </div>
+
+                <div class="ab-summary-text-box mt-4">
+                  <label>Engine A/B Test Summary:</label>
+                  <pre id="ab-summary-text" class="mono-code scroll-y"></pre>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills Overlap & Notes Grid -->
+            <div class="grid-2-1 mb-4">
+              <!-- Skills Pills Card -->
+              <div class="card glass-panel">
+                <h2>Skill Matching Analysis</h2>
+                <p class="text-secondary mb-3">Check required, preferred, and bonus skills alignment.</p>
+                
+                <div class="skills-block">
+                  <h3>Matched Skills</h3>
+                  <div id="match-matched-skills" class="skills-pills-row">
+                    <!-- pills -->
+                  </div>
+                </div>
+                <div class="skills-block mt-3">
+                  <h3>Missing Skills</h3>
+                  <div id="match-missing-skills" class="skills-pills-row">
+                    <!-- pills -->
+                  </div>
+                </div>
+                <div class="skills-block mt-3">
+                  <h3>Preferred & Bonus Skills</h3>
+                  <div id="match-preferred-skills" class="skills-pills-row">
+                    <!-- pills -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- Scorer notes -->
+              <div class="card glass-panel">
+                <h2>Engine Observations</h2>
+                <p class="text-secondary mb-3">Notes generated by match criteria evaluation.</p>
+                <ul id="match-notes-list" class="notes-bullet-list">
+                  <!-- bullets -->
+                </ul>
+
+                <div class="download-report-box mt-4">
+                  <h3>Download Formatted Reports</h3>
+                  <div class="export-btn-group">
+                    <a id="btn-export-txt" href="#" target="_blank" class="btn btn-secondary text-xs">📄 Download TXT</a>
+                    <a id="btn-export-html" href="#" target="_blank" class="btn btn-secondary text-xs">🌐 Interactive HTML</a>
+                    <a id="btn-export-json" href="#" target="_blank" class="btn btn-secondary text-xs">📁 Export JSON</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Full Text Report preview -->
+            <div class="card glass-panel">
+              <h2>Formatted Console Report</h2>
+              <p class="text-secondary mb-2">The complete candidate report prepared for recruiters.</p>
+              <pre id="match-console-report" class="console-box scroll-y"></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. AI PROMPT PLAYGROUND TAB -->
+        <section id="ai-tab" class="tab-pane">
+          <div class="card glass-panel match-selection-bar mb-4">
+            <div class="grid-3 gap-3 align-items-end">
+              <div class="form-group mb-0">
+                <label for="ai-resume-select">Select Candidate Profile</label>
+                <select id="ai-resume-select" class="form-select" onchange="updateAIPrompts()"></select>
+              </div>
+              <div class="form-group mb-0">
+                <label for="ai-job-select">Select Job Position</label>
+                <select id="ai-job-select" class="form-select" onchange="updateAIPrompts()"></select>
+              </div>
+              <button class="btn btn-primary" onclick="updateAIPrompts()">⚡ Generate AI Prompts</button>
+            </div>
+          </div>
+
+          <div class="grid-1-2">
+            <!-- Sidebar list of prompts -->
+            <div class="card glass-panel select-prompts-sidebar">
+              <h2>Available Prompts</h2>
+              <p class="text-secondary mb-3">Click on a prompt type to copy the engineered template.</p>
+              
+              <div class="prompt-menu-list">
+                <button class="prompt-menu-item active" onclick="showPrompt('extraction')">
+                  <strong>1. Data Extraction</strong>
+                  <span>Extract JSON from resume text</span>
+                </button>
+                <button class="prompt-menu-item" onclick="showPrompt('categorization')">
+                  <strong>2. Taxonomy Categorization</strong>
+                  <span>Sort skills into taxonomy</span>
+                </button>
+                <button class="prompt-menu-item" onclick="showPrompt('matching')">
+                  <strong>3. Recruiters Explanation</strong>
+                  <span>Generate plain-English review</span>
+                </button>
+                <button class="prompt-menu-item" onclick="showPrompt('recommendation')">
+                  <strong>4. Interview Questions</strong>
+                  <span>Generate customized questions</span>
+                </button>
+                <button class="prompt-menu-item" onclick="showPrompt('resume_feedback')">
+                  <strong>5. Resume Feedback</strong>
+                  <span>Actionable tips for applicant</span>
+                </button>
+                <button class="prompt-menu-item" onclick="showPrompt('score_explanation')">
+                  <strong>6. Hiring Manager Brief</strong>
+                  <span>Simple score explanation</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Content preview -->
+            <div class="card glass-panel prompt-preview-card">
+              <div class="card-header">
+                <div>
+                  <h2 id="prompt-preview-title">Resume Data Extraction Prompt</h2>
+                  <p class="text-secondary" id="prompt-preview-subtitle">Engineered template to extract JSON structure.</p>
+                </div>
+                <button class="btn btn-secondary text-xs" onclick="copyPromptToClipboard()">📋 Copy Prompt</button>
+              </div>
+              <div class="prompt-text-container mt-3">
+                <textarea id="prompt-preview-textarea" class="form-control mono-code" rows="18" readonly></textarea>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. SAVED EXPORTS TAB -->
+        <section id="exports-tab" class="tab-pane">
+          <div class="card glass-panel">
+            <div class="card-header">
+              <div>
+                <h2>Saved Reports Archives</h2>
+                <p class="text-secondary">View and download all exported text reports, HTML dashboards, and JSON datasets.</p>
+              </div>
+              <button class="btn btn-secondary" onclick="loadExports()">🔄 Scan Output Directory</button>
+            </div>
+            
+            <div class="exports-grid mt-4">
+              <div class="export-column">
+                <h3>🌐 Interactive HTML Dashboards</h3>
+                <ul id="exports-html-list" class="exports-list">
+                  <!-- dynamically populated -->
+                </ul>
+              </div>
+              <div class="export-column">
+                <h3>📄 Plain Text Reports</h3>
+                <ul id="exports-txt-list" class="exports-list">
+                  <!-- dynamically populated -->
+                </ul>
+              </div>
+              <div class="export-column">
+                <h3>📁 Structured JSON Datasets</h3>
+                <ul id="exports-json-list" class="exports-list">
+                  <!-- dynamically populated -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- UPLOAD RESUME MODAL -->
+  <div id="upload-modal" class="modal-overlay hidden">
+    <div class="modal-box glass-panel">
+      <div class="modal-header">
+        <h2>Upload Candidate Resume</h2>
+        <button class="modal-close-btn" onclick="closeUploadModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="text-secondary mb-3">Upload a plain text resume file (.txt). We will automatically parse and save it.</p>
+        <div class="drop-zone" id="modal-drop-zone">
+          <span class="drop-zone-icon">📤</span>
+          <span class="drop-zone-text">Drag and drop resume.txt here or click to browse</span>
+          <input type="file" id="modal-file-input" accept=".txt" class="hidden">
+        </div>
+        <div id="modal-loading" class="spinner-container hidden mt-3">
+          <div class="loading-spinner"></div>
+          <p>Parsing resume contents...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

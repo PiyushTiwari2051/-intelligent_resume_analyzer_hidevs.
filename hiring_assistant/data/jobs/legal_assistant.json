@@ -1,0 +1,19 @@
+{
+  "title": "Legal Assistant",
+  "department": "Legal",
+  "required_skills": [
+    "Legal Research",
+    "Document Drafting",
+    "Calendar Management",
+    "Filing",
+    "Contracting"
+  ],
+  "preferred_skills": [
+    "Corporate Law",
+    "Excel",
+    "Litigation Support"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Organize litigation files, draft standard agreements, and coordinate attorney calendar dates."
+}

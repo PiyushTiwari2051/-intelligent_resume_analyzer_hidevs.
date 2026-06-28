@@ -1,0 +1,19 @@
+{
+  "title": "Operations Lead",
+  "department": "Operations",
+  "required_skills": [
+    "Operations",
+    "Process Improvement",
+    "Team Management",
+    "KPI Tracking",
+    "Budgeting"
+  ],
+  "preferred_skills": [
+    "Six Sigma",
+    "Excel",
+    "Data Analytics"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Direct daily business functions, audit workflow throughput, and coordinate process optimizations."
+}

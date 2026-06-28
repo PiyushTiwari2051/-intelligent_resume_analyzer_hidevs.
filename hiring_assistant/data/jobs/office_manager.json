@@ -1,0 +1,18 @@
+{
+  "title": "Office Manager",
+  "department": "Operations",
+  "required_skills": [
+    "Office Administration",
+    "Scheduling",
+    "Communications",
+    "Inventory",
+    "Vendor Management"
+  ],
+  "preferred_skills": [
+    "Excel",
+    "Event Planning"
+  ],
+  "min_experience": 2,
+  "min_education": "High School Diploma",
+  "description": "Coordinate facilities maintenance, manage office supplies orders, and receive visiting clients."
+}

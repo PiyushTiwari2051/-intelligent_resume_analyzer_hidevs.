@@ -1,0 +1,19 @@
+{
+  "title": "Social Media Manager",
+  "department": "Marketing",
+  "required_skills": [
+    "Social Media",
+    "Content Creation",
+    "Analytics",
+    "Community Management",
+    "Copywriting"
+  ],
+  "preferred_skills": [
+    "Canva",
+    "Video Editing",
+    "Paid Ads"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Manage corporate social media accounts, draft captions, and respond to community messages."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Compliance Specialist",
+  "department": "Legal",
+  "required_skills": [
+    "Compliance",
+    "Auditing",
+    "Policy Research",
+    "Reporting",
+    "Risk Management"
+  ],
+  "preferred_skills": [
+    "SOX",
+    "GDPR",
+    "Internal Audit"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Audit regulatory files compliance, draft policy briefings, and evaluate internal control risks."
+}

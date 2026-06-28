@@ -1,0 +1,19 @@
+{
+  "title": "Account Executive",
+  "department": "Sales",
+  "required_skills": [
+    "B2B Sales",
+    "Negotiation",
+    "Sales Closing",
+    "Salesforce",
+    "Product Demo"
+  ],
+  "preferred_skills": [
+    "Enterprise Sales",
+    "CRM",
+    "Contracting"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Own sales cycles, negotiate pricing contracts, give technical product presentations, and close deals."
+}

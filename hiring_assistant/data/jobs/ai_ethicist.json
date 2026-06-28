@@ -1,0 +1,19 @@
+{
+  "title": "AI Ethicist",
+  "department": "Compliance",
+  "required_skills": [
+    "AI Governance",
+    "Ethics",
+    "Policy Research",
+    "Compliance",
+    "Risk Assessment"
+  ],
+  "preferred_skills": [
+    "Machine Learning",
+    "Law",
+    "Data Privacy"
+  ],
+  "min_experience": 4,
+  "min_education": "Master's Degree",
+  "description": "Audit model training pipelines for bias, coordinate AI safety compliance, and write ethics charters."
+}

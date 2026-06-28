@@ -1,0 +1,19 @@
+{
+  "title": "Senior Accountant",
+  "department": "Finance",
+  "required_skills": [
+    "Accounting",
+    "General Ledger",
+    "Excel",
+    "Auditing",
+    "Reporting"
+  ],
+  "preferred_skills": [
+    "CPA",
+    "SAP",
+    "Tax Compliance"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Supervise tax audits, coordinate corporate general ledger updates, and prepare balances."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Systems Administrator",
+  "department": "IT Operations",
+  "required_skills": [
+    "Linux",
+    "Windows Server",
+    "Active Directory",
+    "Scripting",
+    "Networking"
+  ],
+  "preferred_skills": [
+    "Bash",
+    "PowerShell",
+    "DNS",
+    "Virtualization"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Maintain company server infrastructure, user directories, system backups, and network policies."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Legal Counsel",
+  "department": "Legal",
+  "required_skills": [
+    "Corporate Law",
+    "Contract Drafting",
+    "Legal Research",
+    "Risk Management",
+    "Negotiation"
+  ],
+  "preferred_skills": [
+    "JD degree",
+    "Bar Association Member",
+    "SaaS Deals"
+  ],
+  "min_experience": 5,
+  "min_education": "Juris Doctor",
+  "description": "Draft client licensing contracts, evaluate intellectual property filings, and research legal matters."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Account Manager",
+  "department": "Sales",
+  "required_skills": [
+    "Client Relations",
+    "Upselling",
+    "Account Management",
+    "CRM",
+    "Negotiation"
+  ],
+  "preferred_skills": [
+    "Salesforce",
+    "Excel",
+    "Public Speaking"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Nurture client relationships, identify account expansion opportunities, and execute upgrades."
+}

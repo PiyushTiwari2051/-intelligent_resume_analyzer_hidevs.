@@ -1,0 +1,19 @@
+{
+  "title": "Contract Specialist",
+  "department": "Legal",
+  "required_skills": [
+    "Contract Administration",
+    "Negotiation",
+    "Legal Review",
+    "Drafting",
+    "Document Management"
+  ],
+  "preferred_skills": [
+    "NDAs",
+    "SaaS Contracts",
+    "Corporate Law"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Administer NDAs, review customer sales agreement contracts, and track contract milestones."
+}

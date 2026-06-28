@@ -1,0 +1,19 @@
+{
+  "title": "Technical Product Manager",
+  "department": "Product",
+  "required_skills": [
+    "Product Management",
+    "APIs",
+    "Agile",
+    "SQL",
+    "System Design"
+  ],
+  "preferred_skills": [
+    "Python",
+    "Jira",
+    "Technical Writing"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Bridge engineering and business, managing API roadmaps, databases configurations, and services integrations."
+}

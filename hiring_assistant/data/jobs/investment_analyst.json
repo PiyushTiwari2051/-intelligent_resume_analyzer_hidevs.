@@ -1,0 +1,19 @@
+{
+  "title": "Investment Analyst",
+  "department": "Finance",
+  "required_skills": [
+    "Financial Modeling",
+    "Market Research",
+    "Excel",
+    "Data Analysis",
+    "Due Diligence"
+  ],
+  "preferred_skills": [
+    "CFA",
+    "Python",
+    "SQL"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Analyze equity profiles, build cash flow projections models, and perform market risk studies."
+}

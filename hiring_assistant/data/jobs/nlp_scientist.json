@@ -1,0 +1,20 @@
+{
+  "title": "NLP Scientist",
+  "department": "AI Research",
+  "required_skills": [
+    "Python",
+    "NLP",
+    "Transformers",
+    "PyTorch",
+    "Git"
+  ],
+  "preferred_skills": [
+    "Hugging Face",
+    "LLMs",
+    "BERT",
+    "Spacy"
+  ],
+  "min_experience": 4,
+  "min_education": "Ph.D.",
+  "description": "Develop and tune large language models, tokenizer structures, and text embedding architectures."
+}

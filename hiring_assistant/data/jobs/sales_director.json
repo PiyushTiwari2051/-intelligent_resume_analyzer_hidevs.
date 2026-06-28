@@ -1,0 +1,19 @@
+{
+  "title": "Sales Director",
+  "department": "Sales",
+  "required_skills": [
+    "Sales Management",
+    "Leadership",
+    "Sales Strategy",
+    "Forecasting",
+    "Budgeting"
+  ],
+  "preferred_skills": [
+    "Enterprise B2B",
+    "CRM",
+    "Mentorship"
+  ],
+  "min_experience": 7,
+  "min_education": "Bachelor's Degree",
+  "description": "Lead the sales department, coordinate quota distribution, and forecast sales pipelines."
+}

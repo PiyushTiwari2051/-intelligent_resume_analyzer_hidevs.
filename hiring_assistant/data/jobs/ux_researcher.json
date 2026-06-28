@@ -1,0 +1,19 @@
+{
+  "title": "UX Researcher",
+  "department": "Design",
+  "required_skills": [
+    "User Research",
+    "Usability Testing",
+    "Data Analysis",
+    "Interviews",
+    "Personas"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "Quantitative Analysis",
+    "Survey Design"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Organize candidate tests, write user persona maps, compile field metrics, and present insight summaries."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Agile Coach",
+  "department": "Operations",
+  "required_skills": [
+    "Agile",
+    "Scrum",
+    "Mentorship",
+    "Training",
+    "Kanban"
+  ],
+  "preferred_skills": [
+    "SPC",
+    "Scale Agile",
+    "Leadership Coaching"
+  ],
+  "min_experience": 6,
+  "min_education": "Bachelor's Degree",
+  "description": "Train development squads in agile methodologies and coordinate cross-department agile transformations."
+}

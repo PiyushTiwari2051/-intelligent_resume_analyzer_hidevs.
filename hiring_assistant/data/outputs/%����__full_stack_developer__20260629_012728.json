@@ -1,0 +1,67 @@
+{
+  "candidate": {
+    "name": "%����",
+    "email": "",
+    "phone": "",
+    "skills": [
+      "r",
+      "go"
+    ],
+    "experience": 0,
+    "education": "Master's",
+    "job_titles": [],
+    "companies": [],
+    "summary": "",
+    "score": 20.0,
+    "matched_job": "Full Stack Developer",
+    "score_breakdown": {
+      "skill_score": 0.0,
+      "experience_score": 0.0,
+      "education_score": 20.0,
+      "bonus_score": 0.0
+    },
+    "parsed_at": "2026-06-29 01:27:26"
+  },
+  "job": {
+    "title": "Full Stack Developer",
+    "department": "Engineering",
+    "required_skills": [
+      "react",
+      "node.js",
+      "javascript",
+      "sql",
+      "git"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "mongodb",
+      "docker",
+      "graphql"
+    ],
+    "min_experience": 4,
+    "preferred_experience": 0,
+    "required_education": "Any",
+    "description": "Design and build complete web applications from frontend interface to backend services.",
+    "location": "On-site",
+    "salary_range": "Negotiable",
+    "skill_weights": {}
+  },
+  "total_score": 20.0,
+  "skill_score": 0.0,
+  "experience_score": 0.0,
+  "education_score": 20.0,
+  "matched_skills": [],
+  "missing_skills": [
+    "react",
+    "node.js",
+    "javascript",
+    "sql",
+    "git"
+  ],
+  "bonus_skills": [],
+  "algorithm_used": "WeightedScoring(skills=50%, exp=30%, edu=20%)",
+  "notes": [
+    "Candidate has 0 yr(s) vs required 4 yr(s). Experience gap: 4 yr(s)."
+  ],
+  "recommendation": "✗  NOT RECOMMENDED"
+}

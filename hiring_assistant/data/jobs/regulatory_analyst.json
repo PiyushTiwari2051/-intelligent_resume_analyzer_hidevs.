@@ -1,0 +1,19 @@
+{
+  "title": "Regulatory Analyst",
+  "department": "Legal",
+  "required_skills": [
+    "Regulatory Research",
+    "Policy Analysis",
+    "Reporting",
+    "Compliance",
+    "Data Gathering"
+  ],
+  "preferred_skills": [
+    "Legal Writing",
+    "Excel",
+    "Finance"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Monitor regional regulatory updates, analyze code change requirements, and write compliance summaries."
+}

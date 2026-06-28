@@ -1,0 +1,19 @@
+{
+  "title": "Platform Engineer",
+  "department": "Engineering",
+  "required_skills": [
+    "Kubernetes",
+    "Terraform",
+    "Go",
+    "GitOps",
+    "AWS"
+  ],
+  "preferred_skills": [
+    "ArgoCD",
+    "Helm",
+    "Internal Developer Platforms"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Build internal developer templates, automate cloud accounts provisioning, and design clusters."
+}

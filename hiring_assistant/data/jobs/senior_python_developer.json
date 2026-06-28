@@ -1,0 +1,19 @@
+{
+  "title": "Senior Python Developer",
+  "department": "Engineering",
+  "required_skills": ["python", "django", "flask", "sql", "git", "rest api"],
+  "preferred_skills": ["docker", "aws", "kubernetes", "unit testing", "ci/cd"],
+  "min_experience": 5,
+  "preferred_experience": 8,
+  "required_education": "Bachelor's",
+  "description": "We are looking for a Senior Python Developer to lead the design and development of our core backend systems. You will build scalable REST APIs, integrate database solutions, and collaborate with frontend engineers.",
+  "location": "Remote",
+  "salary_range": "$120,000 - $150,000",
+  "skill_weights": {
+    "python": 3.0,
+    "django": 2.0,
+    "sql": 1.5,
+    "git": 1.0,
+    "rest api": 1.5
+  }
+}

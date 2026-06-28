@@ -1,0 +1,19 @@
+{
+  "title": "BI Developer",
+  "department": "Data",
+  "required_skills": [
+    "SQL",
+    "PowerBI",
+    "SSIS",
+    "Data Warehousing",
+    "ETL"
+  ],
+  "preferred_skills": [
+    "DAX",
+    "Tableau",
+    "Excel"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Develop and manage corporate dashboards, data warehouses, and automated extraction logic."
+}

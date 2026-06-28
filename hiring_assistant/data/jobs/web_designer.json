@@ -1,0 +1,19 @@
+{
+  "title": "Web Designer",
+  "department": "Design",
+  "required_skills": [
+    "Figma",
+    "HTML",
+    "CSS",
+    "Responsive Design",
+    "UI Design"
+  ],
+  "preferred_skills": [
+    "Webflow",
+    "WordPress",
+    "JavaScript"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Design custom web layouts, optimize sites for mobile viewports, and launch landing pages."
+}

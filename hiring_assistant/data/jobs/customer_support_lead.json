@@ -1,0 +1,18 @@
+{
+  "title": "Customer Support Lead",
+  "department": "Customer Support",
+  "required_skills": [
+    "Customer Service",
+    "Leadership",
+    "Ticketing Systems",
+    "Quality Assurance",
+    "Training"
+  ],
+  "preferred_skills": [
+    "Zendesk",
+    "Conflict Resolution"
+  ],
+  "min_experience": 4,
+  "min_education": "Associate's Degree",
+  "description": "Lead support agents, run onboarding classes, and audit ticket resolutions for compliance."
+}

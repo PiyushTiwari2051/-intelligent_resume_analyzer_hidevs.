@@ -1,0 +1,19 @@
+{
+  "title": "Customer Support Representative",
+  "department": "Customer Support",
+  "required_skills": [
+    "Customer Service",
+    "Troubleshooting",
+    "Zendesk",
+    "Communication",
+    "Ticketing Systems"
+  ],
+  "preferred_skills": [
+    "Excel",
+    "Technical Support",
+    "Live Chat"
+  ],
+  "min_experience": 1,
+  "min_education": "High School Diploma",
+  "description": "Resolve inbound customer queries, log Zendesk tickets, and triage platform configuration bugs."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Analytics Manager",
+  "department": "Data",
+  "required_skills": [
+    "SQL",
+    "Statistics",
+    "A/B Testing",
+    "Project Management",
+    "Leadership"
+  ],
+  "preferred_skills": [
+    "Python",
+    "Tableau",
+    "Product Analytics"
+  ],
+  "min_experience": 6,
+  "min_education": "Bachelor's Degree",
+  "description": "Lead a team of analysts, scope research tasks, and present business metrics to executives."
+}

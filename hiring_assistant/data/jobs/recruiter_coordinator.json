@@ -1,0 +1,18 @@
+{
+  "title": "Recruiter Coordinator",
+  "department": "Human Resources",
+  "required_skills": [
+    "Scheduling",
+    "ATS",
+    "Calendar Management",
+    "Communications",
+    "Onboarding"
+  ],
+  "preferred_skills": [
+    "Google Suite",
+    "Excel"
+  ],
+  "min_experience": 1,
+  "min_education": "Associate's Degree",
+  "description": "Coordinate candidate interview schedules, log feedback, and organize welcome packets."
+}

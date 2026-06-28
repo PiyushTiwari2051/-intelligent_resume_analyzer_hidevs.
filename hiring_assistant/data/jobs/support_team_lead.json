@@ -1,0 +1,19 @@
+{
+  "title": "Support Team Lead",
+  "department": "Customer Support",
+  "required_skills": [
+    "Leadership",
+    "Customer Support",
+    "Zendesk",
+    "KPI Tracking",
+    "Escalations"
+  ],
+  "preferred_skills": [
+    "Training",
+    "CRM",
+    "Conflict Resolution"
+  ],
+  "min_experience": 4,
+  "min_education": "Associate's Degree",
+  "description": "Manage support agents, oversee queue response time KPIs, and resolve client escalations."
+}

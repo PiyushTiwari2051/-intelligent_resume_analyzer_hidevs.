@@ -1,0 +1,19 @@
+{
+  "title": "Customer Success Manager",
+  "department": "Sales",
+  "required_skills": [
+    "Customer Success",
+    "Onboarding",
+    "Relationship Management",
+    "Retention",
+    "SaaS"
+  ],
+  "preferred_skills": [
+    "Salesforce",
+    "Conflict Resolution",
+    "Data Analytics"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Onboard corporate clients, track system health metrics, manage contract renewals, and prevent churn."
+}

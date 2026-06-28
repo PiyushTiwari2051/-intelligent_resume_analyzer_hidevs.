@@ -1,0 +1,18 @@
+{
+  "title": "Inside Sales Specialist",
+  "department": "Sales",
+  "required_skills": [
+    "Inside Sales",
+    "CRM",
+    "Email Outreach",
+    "Salesforce",
+    "Negotiation"
+  ],
+  "preferred_skills": [
+    "Cold Calling",
+    "Product Demos"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Manage inbound sales requests, answer product feature queries, and negotiate sales contracts."
+}

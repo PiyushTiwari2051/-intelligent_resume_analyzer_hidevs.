@@ -1,0 +1,19 @@
+{
+  "title": "Technical Support Lead",
+  "department": "Customer Support",
+  "required_skills": [
+    "Troubleshooting",
+    "Leadership",
+    "APIs",
+    "SQL",
+    "Jira"
+  ],
+  "preferred_skills": [
+    "Scripting",
+    "Docker",
+    "SLA Management"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Lead Tier-2 technical support engineering groups, assign ticket escalations, and review SLA targets."
+}

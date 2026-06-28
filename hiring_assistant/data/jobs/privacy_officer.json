@@ -1,0 +1,19 @@
+{
+  "title": "Privacy Officer",
+  "department": "Legal",
+  "required_skills": [
+    "GDPR",
+    "Data Privacy",
+    "Compliance",
+    "Auditing",
+    "Security Policies"
+  ],
+  "preferred_skills": [
+    "CIPP",
+    "ISO 27001",
+    "Information Security"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Coordinate GDPR compliance programs, draft cookies and privacy policies, and inspect data repositories."
+}

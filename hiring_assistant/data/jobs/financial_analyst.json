@@ -1,0 +1,19 @@
+{
+  "title": "Financial Analyst",
+  "department": "Finance",
+  "required_skills": [
+    "Financial Modeling",
+    "Excel",
+    "SQL",
+    "Reporting",
+    "Data Analysis"
+  ],
+  "preferred_skills": [
+    "Tableau",
+    "VBA",
+    "PowerBI"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Build forecasting models, analyze project budgets, and present financial summaries."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Illustrator",
+  "department": "Design",
+  "required_skills": [
+    "Drawing",
+    "Adobe Illustrator",
+    "Digital Painting",
+    "Vector Illustration",
+    "Photoshop"
+  ],
+  "preferred_skills": [
+    "Procreate",
+    "Concept Art",
+    "Texturing"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Draw custom digital illustrations, design concept art, and render vectors for marketing campaigns."
+}

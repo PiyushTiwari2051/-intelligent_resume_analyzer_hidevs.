@@ -1,0 +1,19 @@
+{
+  "title": "Program Manager",
+  "department": "Operations",
+  "required_skills": [
+    "Program Management",
+    "Stakeholder Management",
+    "Resource Planning",
+    "Budgeting",
+    "Risk Management"
+  ],
+  "preferred_skills": [
+    "PMP",
+    "SQL",
+    "Change Management"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage parallel corporate projects, balance cross-functional teams resources, and present updates."
+}

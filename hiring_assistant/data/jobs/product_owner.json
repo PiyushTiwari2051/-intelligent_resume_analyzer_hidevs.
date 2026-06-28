@@ -1,0 +1,19 @@
+{
+  "title": "Product Owner",
+  "department": "Product",
+  "required_skills": [
+    "Product Backlog",
+    "Agile",
+    "User Stories",
+    "Jira",
+    "Prioritization"
+  ],
+  "preferred_skills": [
+    "Scrum",
+    "SQL",
+    "UX Basics"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage backlog priorities, translate roadmap inputs into technical user stories, and check features."
+}

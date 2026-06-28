@@ -1,0 +1,19 @@
+{
+  "title": "System Administrator (Linux)",
+  "department": "IT Operations",
+  "required_skills": [
+    "Linux",
+    "Bash",
+    "Apache",
+    "SSH",
+    "Networking"
+  ],
+  "preferred_skills": [
+    "Nginx",
+    "Docker",
+    "Ansible"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Manage virtual servers, partition storage, patch packages, and manage users."
+}

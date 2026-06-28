@@ -1,0 +1,19 @@
+{
+  "title": "AI Product Manager",
+  "department": "Product",
+  "required_skills": [
+    "Product Management",
+    "AI",
+    "Agile",
+    "User Research",
+    "Roadmapping"
+  ],
+  "preferred_skills": [
+    "Machine Learning",
+    "SQL",
+    "UX Design"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Define feature roadmaps for AI-powered SaaS modules, writing technical requirements and aligning stakeholders."
+}

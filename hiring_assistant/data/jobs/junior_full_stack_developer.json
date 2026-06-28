@@ -1,0 +1,20 @@
+{
+  "title": "Junior Full Stack Developer",
+  "department": "Engineering",
+  "required_skills": [
+    "React",
+    "Node.js",
+    "JavaScript",
+    "MongoDB",
+    "Git"
+  ],
+  "preferred_skills": [
+    "TypeScript",
+    "Python",
+    "Express",
+    "Next.js"
+  ],
+  "min_experience": 1,
+  "min_education": "Bachelor's Degree",
+  "description": "Assist in designing, building, and maintaining responsive web applications from database schema to user interfaces."
+}

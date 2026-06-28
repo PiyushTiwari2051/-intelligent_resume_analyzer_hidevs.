@@ -1,0 +1,20 @@
+{
+  "title": "Backend Developer",
+  "department": "Engineering",
+  "required_skills": [
+    "Node.js",
+    "Express",
+    "SQL",
+    "Git",
+    "REST APIs"
+  ],
+  "preferred_skills": [
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "AWS"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Build scalable backend APIs and design relational database schemas. Strong experience in Node.js and SQL is required."
+}

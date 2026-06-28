@@ -1,0 +1,20 @@
+{
+  "title": "Cloud Architect",
+  "department": "Engineering",
+  "required_skills": [
+    "AWS",
+    "Cloud Infrastructure",
+    "Terraform",
+    "Security",
+    "Linux"
+  ],
+  "preferred_skills": [
+    "Kubernetes",
+    "Azure",
+    "Docker",
+    "Ansible"
+  ],
+  "min_experience": 6,
+  "min_education": "Bachelor's Degree",
+  "description": "Design high-availability, fault-tolerant cloud architectures and orchestrate microservices deployments."
+}

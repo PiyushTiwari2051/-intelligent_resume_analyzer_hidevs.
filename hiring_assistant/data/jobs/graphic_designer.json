@@ -1,0 +1,19 @@
+{
+  "title": "Graphic Designer",
+  "department": "Design",
+  "required_skills": [
+    "Adobe Photoshop",
+    "Adobe Illustrator",
+    "InDesign",
+    "Typography",
+    "Visual Identity"
+  ],
+  "preferred_skills": [
+    "Figma",
+    "After Effects",
+    "Branding"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Create marketing collaterals, digital banners, print media layout designs, and corporate guidelines."
+}

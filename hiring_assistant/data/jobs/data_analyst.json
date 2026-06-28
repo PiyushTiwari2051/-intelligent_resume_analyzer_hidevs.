@@ -1,0 +1,20 @@
+{
+  "title": "Data Analyst",
+  "department": "Data",
+  "required_skills": [
+    "SQL",
+    "Excel",
+    "Tableau",
+    "Python",
+    "Statistics"
+  ],
+  "preferred_skills": [
+    "PowerBI",
+    "Pandas",
+    "R",
+    "A/B Testing"
+  ],
+  "min_experience": 2,
+  "min_education": "Bachelor's Degree",
+  "description": "Query structured databases to clean datasets, build dashboard visualizations, and extract insights."
+}

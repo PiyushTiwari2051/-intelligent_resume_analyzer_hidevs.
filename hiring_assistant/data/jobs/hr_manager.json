@@ -1,0 +1,19 @@
+{
+  "title": "HR Manager",
+  "department": "Human Resources",
+  "required_skills": [
+    "HR Generalist",
+    "Leadership",
+    "Labor Law",
+    "Employee Relations",
+    "HRIS"
+  ],
+  "preferred_skills": [
+    "Strategic Planning",
+    "Workday",
+    "Compensation Management"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Lead the HR department, design corporate policies, resolve complex disputes, and manage benefits."
+}

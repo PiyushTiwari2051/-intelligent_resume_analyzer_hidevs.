@@ -1,0 +1,20 @@
+{
+  "title": "Machine Learning Engineer",
+  "department": "AI Research",
+  "required_skills": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Machine Learning",
+    "Git"
+  ],
+  "preferred_skills": [
+    "MLOps",
+    "Docker",
+    "CUDA",
+    "Kubernetes"
+  ],
+  "min_experience": 4,
+  "min_education": "Master's Degree",
+  "description": "Design, deploy, and scale deep learning neural networks in cloud production environments."
+}

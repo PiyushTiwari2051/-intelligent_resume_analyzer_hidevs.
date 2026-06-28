@@ -1,0 +1,96 @@
+{
+  "candidate": {
+    "name": "%����",
+    "email": "piyushtiwari2051@gmail.com",
+    "phone": "216 798.0685",
+    "skills": [
+      "javascript",
+      "sql",
+      "react",
+      "express",
+      "java",
+      "problem solving",
+      "git",
+      "r",
+      "github",
+      "typescript",
+      "mysql",
+      "c#",
+      "mongodb",
+      "python",
+      "node.js",
+      "go"
+    ],
+    "experience": 0,
+    "education": "Master's",
+    "job_titles": [
+      "/T (Ims Engineering College)",
+      "/E (Ims Engineering College)"
+    ],
+    "companies": [
+      "LinkedIn",
+      "Leetcode",
+      "Developer Portfolio",
+      "GitHub)",
+      "Certificate )",
+      "Certificate)",
+      "ATM)"
+    ],
+    "summary": "",
+    "score": 73.0,
+    "matched_job": "Full Stack Developer",
+    "score_breakdown": {
+      "skill_score": 50.0,
+      "experience_score": 0.0,
+      "education_score": 20.0,
+      "bonus_score": 3.0
+    },
+    "parsed_at": "2026-06-29 00:46:29"
+  },
+  "job": {
+    "title": "Full Stack Developer",
+    "department": "Engineering",
+    "required_skills": [
+      "react",
+      "node.js",
+      "javascript",
+      "sql",
+      "git"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "mongodb",
+      "docker",
+      "graphql"
+    ],
+    "min_experience": 4,
+    "preferred_experience": 0,
+    "required_education": "Any",
+    "description": "Design and build complete web applications from frontend interface to backend services.",
+    "location": "On-site",
+    "salary_range": "Negotiable",
+    "skill_weights": {}
+  },
+  "total_score": 73.0,
+  "skill_score": 50.0,
+  "experience_score": 0.0,
+  "education_score": 20.0,
+  "matched_skills": [
+    "react",
+    "node.js",
+    "javascript",
+    "sql",
+    "git"
+  ],
+  "missing_skills": [],
+  "bonus_skills": [
+    "typescript",
+    "mongodb"
+  ],
+  "algorithm_used": "WeightedScoring(skills=50%, exp=30%, edu=20%)",
+  "notes": [
+    "Candidate has 0 yr(s) vs required 4 yr(s). Experience gap: 4 yr(s).",
+    "Preferred skill bonus: 2 match(es) — typescript, mongodb."
+  ],
+  "recommendation": "✓  RECOMMEND"
+}

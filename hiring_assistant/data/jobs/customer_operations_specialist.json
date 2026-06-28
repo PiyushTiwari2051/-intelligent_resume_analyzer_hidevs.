@@ -1,0 +1,19 @@
+{
+  "title": "Customer Operations Specialist",
+  "department": "Customer Support",
+  "required_skills": [
+    "Operations",
+    "Zendesk",
+    "Excel",
+    "Reporting",
+    "Process Improvement"
+  ],
+  "preferred_skills": [
+    "SQL",
+    "SaaS Basics",
+    "Agile"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Monitor support queues logs, write system updates scripts, and coordinate workflow revisions."
+}

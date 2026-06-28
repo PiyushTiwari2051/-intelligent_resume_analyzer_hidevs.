@@ -1,0 +1,19 @@
+{
+  "title": "Contract Manager",
+  "department": "Legal",
+  "required_skills": [
+    "Contract Administration",
+    "Contract Negotiation",
+    "Legal Review",
+    "Team Management",
+    "Risk Management"
+  ],
+  "preferred_skills": [
+    "SaaS Agreements",
+    "Procurement",
+    "Salesforce"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Supervise contract administrators, negotiate partner service Level agreements, and resolve terms disputes."
+}

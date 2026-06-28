@@ -1,0 +1,19 @@
+{
+  "title": "Email Marketer",
+  "department": "Marketing",
+  "required_skills": [
+    "Email Marketing",
+    "Copywriting",
+    "Mailchimp",
+    "Segmentation",
+    "A/B Testing"
+  ],
+  "preferred_skills": [
+    "HTML",
+    "HubSpot",
+    "Marketing Automation"
+  ],
+  "min_experience": 2,
+  "min_education": "Bachelor's Degree",
+  "description": "Design email campaigns, write promotional copies, segment user audiences, and analyze metrics."
+}

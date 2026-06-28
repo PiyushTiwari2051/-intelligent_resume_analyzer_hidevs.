@@ -1,0 +1,19 @@
+{
+  "title": "Finance Manager",
+  "department": "Finance",
+  "required_skills": [
+    "Financial Management",
+    "Leadership",
+    "Budgeting",
+    "Forecasting",
+    "Excel"
+  ],
+  "preferred_skills": [
+    "CPA",
+    "MBA",
+    "SAP"
+  ],
+  "min_experience": 6,
+  "min_education": "Bachelor's Degree",
+  "description": "Direct the finance department, manage corporate cashflow budgets, and audit financial models."
+}

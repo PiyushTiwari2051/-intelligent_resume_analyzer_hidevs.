@@ -1,0 +1,19 @@
+{
+  "title": "Staff Accountant",
+  "department": "Finance",
+  "required_skills": [
+    "Accounting",
+    "General Ledger",
+    "Excel",
+    "Reconciliation",
+    "Tax"
+  ],
+  "preferred_skills": [
+    "QuickBooks",
+    "SAP",
+    "Auditing"
+  ],
+  "min_experience": 2,
+  "min_education": "Bachelor's Degree",
+  "description": "Prepare month-end general ledger reconciliations, process tax files, and audit invoices."
+}

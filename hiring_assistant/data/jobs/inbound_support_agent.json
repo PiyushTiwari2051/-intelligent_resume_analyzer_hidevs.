@@ -1,0 +1,18 @@
+{
+  "title": "Inbound Support Agent",
+  "department": "Customer Support",
+  "required_skills": [
+    "Customer Service",
+    "Phone Support",
+    "Live Chat",
+    "Ticketing Systems",
+    "Data Entry"
+  ],
+  "preferred_skills": [
+    "Speed Typing",
+    "Active Listening"
+  ],
+  "min_experience": 1,
+  "min_education": "High School Diploma",
+  "description": "Field customer phone calls, type live chat replies, and enter ticket updates."
+}

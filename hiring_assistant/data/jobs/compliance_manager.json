@@ -1,0 +1,19 @@
+{
+  "title": "Compliance Manager",
+  "department": "Legal",
+  "required_skills": [
+    "Compliance",
+    "Leadership",
+    "Policy Development",
+    "Auditing",
+    "Regulatory Research"
+  ],
+  "preferred_skills": [
+    "SOX",
+    "GDPR",
+    "Risk Assessment"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Lead the compliance auditing department, draft corporate policies, and coordinate regulatory checks."
+}

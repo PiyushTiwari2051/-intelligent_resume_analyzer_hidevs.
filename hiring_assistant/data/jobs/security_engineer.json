@@ -1,0 +1,20 @@
+{
+  "title": "Security Engineer",
+  "department": "Information Security",
+  "required_skills": [
+    "Cybersecurity",
+    "Network Security",
+    "Cryptography",
+    "Firewalls",
+    "Linux"
+  ],
+  "preferred_skills": [
+    "Penetration Testing",
+    "AWS",
+    "Python",
+    "CISSP"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Perform security threat modeling, monitor network integrity, and implement cryptography protocols."
+}

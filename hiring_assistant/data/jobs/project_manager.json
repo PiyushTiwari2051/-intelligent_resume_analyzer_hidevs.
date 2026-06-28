@@ -1,0 +1,19 @@
+{
+  "title": "Project Manager",
+  "department": "Operations",
+  "required_skills": [
+    "Project Management",
+    "Scheduling",
+    "Budgeting",
+    "Risk Management",
+    "Communications"
+  ],
+  "preferred_skills": [
+    "PMP",
+    "Asana",
+    "MS Project"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Coordinate project sprints, manage client budgets, audit deadlines, and compile client summaries."
+}

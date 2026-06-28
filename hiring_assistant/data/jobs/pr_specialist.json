@@ -1,0 +1,19 @@
+{
+  "title": "PR Specialist",
+  "department": "Marketing",
+  "required_skills": [
+    "Public Relations",
+    "Press Releases",
+    "Communications",
+    "Media Relations",
+    "Crisis Management"
+  ],
+  "preferred_skills": [
+    "Event Planning",
+    "Copywriting",
+    "Brand Strategy"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Draft public statements, maintain media relationships, and organize press events."
+}

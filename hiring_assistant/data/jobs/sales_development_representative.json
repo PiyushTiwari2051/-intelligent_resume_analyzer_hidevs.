@@ -1,0 +1,19 @@
+{
+  "title": "Sales Development Representative",
+  "department": "Sales",
+  "required_skills": [
+    "Lead Generation",
+    "Cold Calling",
+    "Email Outreach",
+    "Salesforce",
+    "Communication"
+  ],
+  "preferred_skills": [
+    "HubSpot",
+    "Negotiation",
+    "CRM Management"
+  ],
+  "min_experience": 1,
+  "min_education": "High School Diploma",
+  "description": "Identify new sales leads, organize outbound campaigns, and schedule product demonstrations."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Accounts Receivable Specialist",
+  "department": "Finance",
+  "required_skills": [
+    "Accounting",
+    "Billing",
+    "Excel",
+    "Data Entry",
+    "Customer Service"
+  ],
+  "preferred_skills": [
+    "QuickBooks",
+    "Collections"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Generate invoices, process check payments, and track client billing logs."
+}

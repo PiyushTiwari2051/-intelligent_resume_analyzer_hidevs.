@@ -1,0 +1,19 @@
+{
+  "title": "Director of Product",
+  "department": "Product",
+  "required_skills": [
+    "Product Management",
+    "Leadership",
+    "Product Strategy",
+    "Budgeting",
+    "Roadmapping"
+  ],
+  "preferred_skills": [
+    "MBA",
+    "Market Analysis",
+    "Mentorship"
+  ],
+  "min_experience": 8,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage the product management division, set product portfolios strategy, and coordinate budgets."
+}

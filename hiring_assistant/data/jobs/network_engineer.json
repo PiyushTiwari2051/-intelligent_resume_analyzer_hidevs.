@@ -1,0 +1,20 @@
+{
+  "title": "Network Engineer",
+  "department": "IT Operations",
+  "required_skills": [
+    "Routing",
+    "Switching",
+    "Firewalls",
+    "VPN",
+    "Cisco"
+  ],
+  "preferred_skills": [
+    "CCNA",
+    "Wireshark",
+    "BGP",
+    "SDN"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Configure, test, and troubleshoot enterprise networks and secure VPN endpoints."
+}

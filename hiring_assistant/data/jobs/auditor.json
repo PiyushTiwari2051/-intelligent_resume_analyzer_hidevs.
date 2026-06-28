@@ -1,0 +1,19 @@
+{
+  "title": "Auditor",
+  "department": "Finance",
+  "required_skills": [
+    "Auditing",
+    "Internal Control",
+    "Excel",
+    "Reporting",
+    "Compliance"
+  ],
+  "preferred_skills": [
+    "CPA",
+    "CIA",
+    "SOX"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Inspect corporate financials, audit internal security controls, and write audit report reviews."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Service Desk Manager",
+  "department": "IT Operations",
+  "required_skills": [
+    "ITIL",
+    "Service Desk",
+    "Team Management",
+    "Asset Management",
+    "Ticketing Systems"
+  ],
+  "preferred_skills": [
+    "SLA Management",
+    "Agile",
+    "Vendor Management"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage service desk teams, audit SLA resolution agreements, and coordinate assets tracking."
+}

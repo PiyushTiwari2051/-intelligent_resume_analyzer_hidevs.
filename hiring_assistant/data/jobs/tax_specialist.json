@@ -1,0 +1,19 @@
+{
+  "title": "Tax Specialist",
+  "department": "Finance",
+  "required_skills": [
+    "Tax Preparation",
+    "Tax Compliance",
+    "Tax Research",
+    "Excel",
+    "Accounting"
+  ],
+  "preferred_skills": [
+    "CPA",
+    "Corporate Tax",
+    "IRS Procedures"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "File tax forms, coordinate corporate tax research, and maintain state regulatory compliance."
+}

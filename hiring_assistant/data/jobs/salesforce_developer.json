@@ -1,0 +1,19 @@
+{
+  "title": "Salesforce Developer",
+  "department": "Business Applications",
+  "required_skills": [
+    "Apex",
+    "Visualforce",
+    "Lightning Web Components",
+    "Salesforce",
+    "SQL"
+  ],
+  "preferred_skills": [
+    "SOQL",
+    "Git",
+    "REST APIs"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Customize and build solutions on the Salesforce CRM platform using Apex and LWC."
+}

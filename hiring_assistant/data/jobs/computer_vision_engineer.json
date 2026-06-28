@@ -1,0 +1,19 @@
+{
+  "title": "Computer Vision Engineer",
+  "department": "AI Research",
+  "required_skills": [
+    "Python",
+    "OpenCV",
+    "Deep Learning",
+    "PyTorch",
+    "C++"
+  ],
+  "preferred_skills": [
+    "YOLO",
+    "TensorRT",
+    "Object Detection"
+  ],
+  "min_experience": 3,
+  "min_education": "Master's Degree",
+  "description": "Build object detection, image classification, and segmentation pipelines for edge-AI hardware."
+}

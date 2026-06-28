@@ -1,0 +1,19 @@
+{
+  "title": "Technical Support Engineer",
+  "department": "Customer Support",
+  "required_skills": [
+    "Troubleshooting",
+    "SQL",
+    "APIs",
+    "Linux",
+    "Ticketing Systems"
+  ],
+  "preferred_skills": [
+    "Bash",
+    "Postman",
+    "AWS"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Investigate Tier-2 product bugs, query database logs, and test client API request blocks."
+}

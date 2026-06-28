@@ -1,0 +1,18 @@
+{
+  "title": "Accounts Payable Specialist",
+  "department": "Finance",
+  "required_skills": [
+    "Accounting",
+    "Invoicing",
+    "Data Entry",
+    "Excel",
+    "Reconciliation"
+  ],
+  "preferred_skills": [
+    "QuickBooks",
+    "ERP Systems"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Review vendor bills, execute accounts payable transfers, and reconcile ledger accounts."
+}

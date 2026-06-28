@@ -1,0 +1,19 @@
+{
+  "title": "General Counsel",
+  "department": "Legal",
+  "required_skills": [
+    "Corporate Law",
+    "Legal Strategy",
+    "Risk Management",
+    "Litigation",
+    "Contract Negotiation"
+  ],
+  "preferred_skills": [
+    "JD degree",
+    "Bar Association Member",
+    "Corporate Governance"
+  ],
+  "min_experience": 8,
+  "min_education": "Juris Doctor",
+  "description": "Oversee corporate legal affairs, supervise outside counsels, and advise board members on risk."
+}

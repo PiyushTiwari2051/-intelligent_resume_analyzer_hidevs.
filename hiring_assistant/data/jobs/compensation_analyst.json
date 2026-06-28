@@ -1,0 +1,19 @@
+{
+  "title": "Compensation Analyst",
+  "department": "Human Resources",
+  "required_skills": [
+    "Excel",
+    "Compensation Analysis",
+    "Reporting",
+    "SQL",
+    "Market Research"
+  ],
+  "preferred_skills": [
+    "Workday",
+    "Job Evaluation",
+    "Statistics"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Audit corporate pay structures, perform market benchmark studies, and evaluate job roles value."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Cloud Security Specialist",
+  "department": "Information Security",
+  "required_skills": [
+    "IAM",
+    "AWS Security",
+    "Kubernetes",
+    "Firewalls",
+    "Compliance"
+  ],
+  "preferred_skills": [
+    "Terraform",
+    "DevSecOps",
+    "SIEM"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Implement AWS IAM policies, audit Docker containers for vulnerability, and deploy firewalls."
+}

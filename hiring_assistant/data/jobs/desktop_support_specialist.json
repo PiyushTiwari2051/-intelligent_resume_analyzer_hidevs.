@@ -1,0 +1,19 @@
+{
+  "title": "Desktop Support Specialist",
+  "department": "IT Operations",
+  "required_skills": [
+    "Hardware Troubleshooting",
+    "Software Installation",
+    "Windows OS",
+    "Mac OS",
+    "Mobile Devices"
+  ],
+  "preferred_skills": [
+    "Active Directory",
+    "Network Cabling",
+    "Printer Management"
+  ],
+  "min_experience": 2,
+  "min_education": "High School Diploma",
+  "description": "Maintain laptop images, perform hardware swaps, set up networks printers, and deploy software."
+}

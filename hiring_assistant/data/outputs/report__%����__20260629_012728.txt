@@ -1,0 +1,85 @@
+══════════════════════════════════════════════════════════════════════
+══               SMARTHIRE — CANDIDATE ANALYSIS REPORT                ══
+══════════════════════════════════════════════════════════════════════
+  Generated : June 29, 2026 at 01:27 AM
+  Algorithm : WeightedScoring(skills=50%, exp=30%, edu=20%)
+──────────────────────────────────────────────────────────────────────
+
+▌ CANDIDATE OVERVIEW
+──────────────────────────────────────────────────────────────────────
+  Name        : %����
+  Email       : Not found
+  Phone       : Not found
+  Experience  : 0 year(s)
+  Education   : Master's
+
+▌ JOB BEING APPLIED FOR
+──────────────────────────────────────────────────────────────────────
+  Title           : Full Stack Developer
+  Department      : Engineering
+  Location        : On-site
+  Min Experience  : 4 year(s)
+  Required Edu    : Any
+  Salary Range    : Negotiable
+
+▌ MATCH SCORE OVERVIEW
+──────────────────────────────────────────────────────────────────────
+
+  OVERALL SCORE:  [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 20.0%
+
+  Skill Match     :  [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0.0%
+                     (0.0 / 50.0 pts)
+
+  Experience Fit  :  [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0.0%
+                     (0.0 / 30.0 pts)
+
+  Education Match :  [██████████████████████████████] 100.0%
+                     (20.0 / 20.0 pts)
+
+▌ SKILLS ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Required skills matched: 0 of 5 (0%)
+
+  ✓ MATCHED SKILLS: None
+
+  ✗ MISSING REQUIRED SKILLS:
+  • react               • node.js
+  • javascript          • sql
+  • git
+
+  ℹ ADDITIONAL CANDIDATE SKILLS (2 total):
+  • r           • go
+
+▌ EXPERIENCE ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Candidate experience : 0 year(s)
+  Minimum required     : 4 year(s)
+  Gap                  : 4 year(s) below minimum
+
+▌ EDUCATION ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Candidate education  : Master's
+  Minimum required     : Any
+  Status               : No education requirement for this role
+
+▌ SCORER NOTES
+──────────────────────────────────────────────────────────────────────
+  ℹ Candidate has 0 yr(s) vs required 4 yr(s). Experience gap: 4 yr(s).
+
+▌ AI PROMPT INTEGRATION POINTS
+──────────────────────────────────────────────────────────────────────
+  The following prompts are ready to send to an AI model:
+
+  1. MATCH EXPLANATION  → core/ai_prompts.build_matching_explanation_prompt(result)
+  2. INTERVIEW QUESTIONS → core/ai_prompts.build_interview_questions_prompt(result)
+  3. RESUME FEEDBACK    → core/ai_prompts.build_resume_feedback_prompt(result)
+  4. SCORE EXPLANATION  → core/ai_prompts.build_score_explanation_prompt(result)
+
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+  ✗  NOT RECOMMENDED
+   Significant gaps — would need substantial upskilling
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+
+══════════════════════════════════════════════════════════════════════
+  Report for: %����  |  Job: Full Stack Developer  |  Score: 20.0/100
+══════════════════════════════════════════════════════════════════════

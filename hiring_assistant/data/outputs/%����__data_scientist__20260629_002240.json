@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "name": "%����",
+    "email": "",
+    "phone": "",
+    "skills": [
+      "r",
+      "go"
+    ],
+    "experience": 0,
+    "education": "Master's",
+    "job_titles": [],
+    "companies": [],
+    "summary": "",
+    "score": 20.0,
+    "matched_job": "Data Scientist",
+    "score_breakdown": {
+      "skill_score": 0.0,
+      "experience_score": 0.0,
+      "education_score": 20.0,
+      "bonus_score": 0.0
+    },
+    "parsed_at": "2026-06-29 00:22:39"
+  },
+  "job": {
+    "title": "Data Scientist",
+    "department": "AI & Analytics",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "pandas",
+      "numpy",
+      "statistics",
+      "sql"
+    ],
+    "preferred_skills": [
+      "deep learning",
+      "tensorflow",
+      "pytorch",
+      "nlp",
+      "gcp"
+    ],
+    "min_experience": 3,
+    "preferred_experience": 5,
+    "required_education": "Master's",
+    "description": "We are seeking a Data Scientist to extract insights from raw data, develop predictive machine learning models, and deploy production pipelines. You will work closely with product and business stakeholders.",
+    "location": "On-site (New York)",
+    "salary_range": "$130,000 - $160,000",
+    "skill_weights": {
+      "python": 2.0,
+      "machine learning": 3.0,
+      "pandas": 1.5,
+      "statistics": 2.0,
+      "sql": 1.5
+    }
+  },
+  "total_score": 20.0,
+  "skill_score": 0.0,
+  "experience_score": 0.0,
+  "education_score": 20.0,
+  "matched_skills": [],
+  "missing_skills": [
+    "python",
+    "machine learning",
+    "pandas",
+    "numpy",
+    "statistics",
+    "sql"
+  ],
+  "bonus_skills": [],
+  "algorithm_used": "WeightedScoring(skills=50%, exp=30%, edu=20%)",
+  "notes": [
+    "Candidate has 0 yr(s) vs required 3 yr(s). Experience gap: 3 yr(s)."
+  ],
+  "recommendation": "✗  NOT RECOMMENDED"
+}

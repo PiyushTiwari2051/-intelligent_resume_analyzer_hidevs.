@@ -1,0 +1,19 @@
+{
+  "title": "Helpdesk Analyst",
+  "department": "IT Operations",
+  "required_skills": [
+    "Helpdesk",
+    "Windows OS",
+    "Active Directory",
+    "Hardware Troubleshooting",
+    "Ticketing Systems"
+  ],
+  "preferred_skills": [
+    "Mac OS",
+    "Office 365",
+    "Network Configuration"
+  ],
+  "min_experience": 2,
+  "min_education": "Associate's Degree",
+  "description": "Support internal staff, configure workspace hardware, reset passwords in AD, and document IT requests."
+}

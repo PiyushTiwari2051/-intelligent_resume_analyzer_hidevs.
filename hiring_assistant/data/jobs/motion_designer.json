@@ -1,0 +1,19 @@
+{
+  "title": "Motion Designer",
+  "department": "Design",
+  "required_skills": [
+    "After Effects",
+    "Premiere Pro",
+    "Motion Graphics",
+    "Video Editing",
+    "Storyboard"
+  ],
+  "preferred_skills": [
+    "Cinema 4D",
+    "Blender",
+    "Illustrator"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Animate user interfaces, export promotional videos, and compile video loops for digital signs."
+}

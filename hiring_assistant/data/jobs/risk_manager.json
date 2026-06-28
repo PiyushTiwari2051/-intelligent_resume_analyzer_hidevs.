@@ -1,0 +1,19 @@
+{
+  "title": "Risk Manager",
+  "department": "Legal",
+  "required_skills": [
+    "Risk Assessment",
+    "Compliance",
+    "Internal Control",
+    "Auditing",
+    "Reporting"
+  ],
+  "preferred_skills": [
+    "Insurance Management",
+    "Finance Basics",
+    "Risk Modeling"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Perform corporate operational risk mapping studies, audit insurance limits, and draft compliance reviews."
+}

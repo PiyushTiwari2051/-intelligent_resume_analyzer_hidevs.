@@ -1,0 +1,19 @@
+{
+  "title": "Scrum Master",
+  "department": "Product",
+  "required_skills": [
+    "Scrum",
+    "Agile",
+    "Jira",
+    "Facilitation",
+    "Conflict Resolution"
+  ],
+  "preferred_skills": [
+    "CSM",
+    "Kanban",
+    "Metrics Tracking"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Facilitate daily standups, sprint reviews, and retrospect sessions. Clean bottlenecks."
+}

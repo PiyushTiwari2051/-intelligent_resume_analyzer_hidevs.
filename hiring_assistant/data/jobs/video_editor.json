@@ -1,0 +1,19 @@
+{
+  "title": "Video Editor",
+  "department": "Design",
+  "required_skills": [
+    "Premiere Pro",
+    "After Effects",
+    "Color Grading",
+    "Audio Editing",
+    "Video Production"
+  ],
+  "preferred_skills": [
+    "DaVinci Resolve",
+    "Photoshop",
+    "Storyboarding"
+  ],
+  "min_experience": 3,
+  "min_education": "Associate's Degree",
+  "description": "Cut promotional video clips, balance audio tracks, grade colors, and export video assets."
+}

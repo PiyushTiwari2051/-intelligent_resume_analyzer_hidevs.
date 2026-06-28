@@ -1,0 +1,19 @@
+{
+  "title": "Operations Manager",
+  "department": "Operations",
+  "required_skills": [
+    "Operations",
+    "Leadership",
+    "Budgeting",
+    "Process Improvement",
+    "Team Management"
+  ],
+  "preferred_skills": [
+    "Six Sigma",
+    "Excel",
+    "ERP"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Manage day-to-day facilities operations, design productivity metrics, and manage budgets."
+}

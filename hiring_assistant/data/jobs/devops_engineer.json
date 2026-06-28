@@ -1,0 +1,20 @@
+{
+  "title": "DevOps Engineer",
+  "department": "Engineering",
+  "required_skills": [
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "CI/CD",
+    "AWS"
+  ],
+  "preferred_skills": [
+    "Terraform",
+    "Jenkins",
+    "Python",
+    "Prometheus"
+  ],
+  "min_experience": 4,
+  "min_education": "Bachelor's Degree",
+  "description": "Automate deployment pipelines and manage cloud-based Kubernetes microservices cluster scale."
+}

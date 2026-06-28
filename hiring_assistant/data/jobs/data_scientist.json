@@ -1,0 +1,20 @@
+{
+  "title": "Data Scientist",
+  "department": "Data",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Pandas",
+    "Scikit-Learn"
+  ],
+  "preferred_skills": [
+    "Deep Learning",
+    "R",
+    "Tableau",
+    "Apache Spark"
+  ],
+  "min_experience": 3,
+  "min_education": "Master's Degree",
+  "description": "Build predictive models and classification algorithms to solve complex business problems."
+}

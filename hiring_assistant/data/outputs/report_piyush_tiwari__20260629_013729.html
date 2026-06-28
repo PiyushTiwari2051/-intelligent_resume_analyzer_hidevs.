@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartHire Report — Piyush Tiwari</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 24px; }
+    .header {
+      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+      color: white;
+      padding: 32px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+    .header h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+    .header .subtitle { color: #94a3b8; font-size: 14px; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      border: 1px solid #e2e8f0;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    .score-circle {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      background: conic-gradient(#ef4444 27.5%, #e2e8f0 0);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .score-inner {
+      width: 90px; height: 90px;
+      border-radius: 50%;
+      background: white;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column;
+    }
+    .score-number { font-size: 26px; font-weight: 800; color: #ef4444; }
+    .score-label { font-size: 10px; color: #94a3b8; font-weight: 500; }
+    .bar-container { margin-bottom: 16px; }
+    .bar-label {
+      display: flex; justify-content: space-between;
+      font-size: 13px; margin-bottom: 4px; color: #64748b;
+    }
+    .bar-track {
+      height: 10px; background: #f1f5f9;
+      border-radius: 5px; overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%; border-radius: 5px;
+      transition: width 0.3s ease;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .info-row {
+      display: flex; justify-content: space-between;
+      padding: 8px 0; border-bottom: 1px solid #f8fafc;
+      font-size: 14px;
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-label { color: #64748b; }
+    .info-value { font-weight: 500; }
+    .recommendation {
+      text-align: center; padding: 20px;
+      border-radius: 12px;
+      background: #ef444418;
+      border: 2px solid #ef444440;
+      font-size: 20px; font-weight: 700;
+      color: #ef4444;
+    }
+    .footer {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 12px;
+      margin-top: 24px;
+      padding: 16px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; font-size: 14px; }
+    @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>🧠 SmartHire — Candidate Analysis Report</h1>
+    <div class="subtitle">Generated June 29, 2026 at 01:37 AM &nbsp;|&nbsp; Algorithm: WeightedScoring(skills=50%, exp=30%, edu=20%)</div>
+  </div>
+
+  <!-- SCORE -->
+  <div class="card" style="text-align:center;">
+    <h2>Overall Match Score</h2>
+    <div class="score-circle">
+      <div class="score-inner">
+        <div class="score-number">28</div>
+        <div class="score-label">OUT OF 100</div>
+      </div>
+    </div>
+    <div class="recommendation">✗  NOT RECOMMENDED</div>
+    <br>
+    <div class="bar-container">
+      <div class="bar-label"><span>Skill Match (0.0/50)</span><span>0%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:0.0%;background:#6366f1;"></div></div>
+    </div>
+    <div class="bar-container">
+      <div class="bar-label"><span>Experience (7.5/30)</span><span>25%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:25.0%;background:#8b5cf6;"></div></div>
+    </div>
+    <div class="bar-container">
+      <div class="bar-label"><span>Education (20.0/20)</span><span>100%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:100.0%;background:#a78bfa;"></div></div>
+    </div>
+  </div>
+
+  <!-- CANDIDATE + JOB INFO -->
+  <div class="grid-2">
+    <div class="card">
+      <h2>Candidate</h2>
+      <div class="info-row"><span class="info-label">Name</span><span class="info-value">Piyush Tiwari</span></div>
+      <div class="info-row"><span class="info-label">Email</span><span class="info-value">piyushtiwari2051@gmail.com</span></div>
+      <div class="info-row"><span class="info-label">Phone</span><span class="info-value">—</span></div>
+      <div class="info-row"><span class="info-label">Experience</span><span class="info-value">1 year(s)</span></div>
+      <div class="info-row"><span class="info-label">Education</span><span class="info-value">Bachelor's</span></div>
+      <div class="info-row"><span class="info-label">Skills Count</span><span class="info-value">12 skills</span></div>
+    </div>
+    <div class="card">
+      <h2>Job Position</h2>
+      <div class="info-row"><span class="info-label">Title</span><span class="info-value">Email Marketer</span></div>
+      <div class="info-row"><span class="info-label">Department</span><span class="info-value">Marketing</span></div>
+      <div class="info-row"><span class="info-label">Location</span><span class="info-value">On-site</span></div>
+      <div class="info-row"><span class="info-label">Min Experience</span><span class="info-value">2 year(s)</span></div>
+      <div class="info-row"><span class="info-label">Education Req</span><span class="info-value">Any</span></div>
+      <div class="info-row"><span class="info-label">Salary</span><span class="info-value">Negotiable</span></div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="card">
+    <h2>Required Skills (0/5 matched)</h2>
+    <div><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ email marketing</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ copywriting</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ mailchimp</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ segmentation</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ a/b testing</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Preferred Skills</h2>
+    <div><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ html</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ hubspot</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;">✗ marketing automation</span></div>
+  </div>
+
+  <div class='card'><h2>Additional Candidate Skills</h2><div><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">react</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">express</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">java</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">next.js</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">git</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">github</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">typescript</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">mysql</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">mongodb</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">python</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">node.js</span><span style="display:inline-block; padding:3px 10px; margin:3px; border-radius:999px; font-size:13px; font-family:monospace; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1;">unit testing</span></div></div>
+
+  <!-- WORK HISTORY -->
+  <div class="grid-2">
+    <div class="card">
+      <h2>Previous Roles</h2>
+      <ul><li>Software Engineering Virtual Intern - Ai/Ml2026</li><li>Android Developer Virtual Intern 2026</li></ul>
+    </div>
+    <div class="card">
+      <h2>Companies</h2>
+      <ul><li>LinkedIn</li><li>LeetCode</li><li>Portfolio</li><li>GitHub</li><li>Software Engineering Virtual Intern</li></ul>
+    </div>
+  </div>
+
+  <!-- NOTES -->
+  <div class="card">
+    <h2>Scorer Notes & Observations</h2>
+    <ul><li style="margin-bottom:6px;">Candidate has 1 yr(s) vs required 2 yr(s). Experience gap: 1 yr(s).</li></ul>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    SmartHire Intelligent Hiring Assistant &nbsp;•&nbsp; Capstone Project &nbsp;•&nbsp; June 29, 2026 at 01:37 AM
+    <br>This report was generated algorithmically. All hiring decisions should involve human judgment.
+  </div>
+
+</div>
+</body>
+</html>

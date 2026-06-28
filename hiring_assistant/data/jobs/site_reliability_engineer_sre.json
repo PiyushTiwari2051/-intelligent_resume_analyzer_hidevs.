@@ -1,0 +1,20 @@
+{
+  "title": "Site Reliability Engineer (SRE)",
+  "department": "Engineering",
+  "required_skills": [
+    "Linux",
+    "Python",
+    "Prometheus",
+    "Kubernetes",
+    "Troubleshooting"
+  ],
+  "preferred_skills": [
+    "Go",
+    "Grafana",
+    "Terraform",
+    "Incidents Management"
+  ],
+  "min_experience": 5,
+  "min_education": "Bachelor's Degree",
+  "description": "Measure service level indicators (SLIs), resolve server crashes, and optimize microservice runtimes."
+}

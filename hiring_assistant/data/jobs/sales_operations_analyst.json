@@ -1,0 +1,19 @@
+{
+  "title": "Sales Operations Analyst",
+  "department": "Sales",
+  "required_skills": [
+    "SQL",
+    "Salesforce",
+    "Excel",
+    "Data Analysis",
+    "Reporting"
+  ],
+  "preferred_skills": [
+    "Tableau",
+    "Python",
+    "Sales Forecasting"
+  ],
+  "min_experience": 3,
+  "min_education": "Bachelor's Degree",
+  "description": "Build pipelines reports, configure automated triggers, and extract regional metrics."
+}
