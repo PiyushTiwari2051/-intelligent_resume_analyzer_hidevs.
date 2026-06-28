@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Databases & Vector Stores
+hiring_assistant/data/chroma_db/
+data/chroma_db/
+.chroma/
+
+# Sourced Resumes (Candidate privacy protection)
+hiring_assistant/data/resumes/*
+!hiring_assistant/data/resumes/.gitkeep
+
+# Match Screening Output Reports
+hiring_assistant/data/outputs/*
+!hiring_assistant/data/outputs/.gitkeep
+
+# Environment variables & API keys
+.env
+.env.*
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.project
+.pydevproject
