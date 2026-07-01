@@ -54,7 +54,7 @@ flowchart TD
     K --> L[(Chroma Vector DB Store)]
 ```
 
-### Screening & Auditing Loop
+## Screening & Auditing Loop
 ```mermaid
 flowchart LR
     Job[Job Description JSON] & Cand[Parsed Candidate Data] --> Match[Deterministic Matcher]
